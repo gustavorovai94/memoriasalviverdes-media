@@ -1,0 +1,107 @@
+{
+ "id": "20261204-barboza-revela-infiltracoes-no-palmeiras-e-foca-na-copa-do-b",
+ "photo": "photo.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "kick": "Bastidores do título",
+   "title": [
+    "Quase dois meses",
+    "jogando com dor"
+   ],
+   "sub": "**Barboza** revelou que atuou à base de infiltrações antes de ser campeão da Libertadores."
+  },
+  {
+   "type": "cards",
+   "kick": "A origem",
+   "title": [
+    "Acidente",
+    "na academia"
+   ],
+   "cards": [
+    "Uma barra caiu no **pé esquerdo**, o dominante do zagueiro",
+    "Segundo ele, o pé **não fraturou**, mas a pancada pegou a unha",
+    "Foram **quase dois meses** com infiltração para conseguir jogar"
+   ]
+  },
+  {
+   "type": "text",
+   "kick": "A rotina",
+   "title": [
+    "Quase sem",
+    "treinar"
+   ],
+   "paragraphs": [
+    "Barboza conta que não sentia o dedo durante as partidas, mas sentia **tudo depois**, e saía mancando.",
+    "Com jogos a cada três ou quatro dias e a disputa do Brasileiro, ele seguiu **jogo a jogo**."
+   ]
+  },
+  {
+   "type": "cards",
+   "kick": "O momento mais duro",
+   "title": [
+    "Até um furo",
+    "na chuteira"
+   ],
+   "cards": [
+    "Ele **furou a chuteira** para o calçado não apertar o local",
+    "Contra o Internacional, levou um novo pisão e o ferimento **voltou a sangrar**",
+    "Com o corpo médico, decidiu **tirar a unha** e tratar a ferida, que depois fechou"
+   ]
+  },
+  {
+   "type": "bignum",
+   "kick": "Final da Libertadores",
+   "number": "18",
+   "label": "pontos no supercílio",
+   "sub": "Foi a marca da conquista sobre o **Estudiantes**, em Montevidéu."
+  },
+  {
+   "type": "text",
+   "kick": "A ideologia",
+   "title": [
+    "Um torcedor",
+    "em campo"
+   ],
+   "paragraphs": [
+    "Ele lembra que, na primeira coletiva, avisou que **“ia jogar como um torcedor em campo”**.",
+    "Para o zagueiro, o elenco não se conforma com só uma taça."
+   ]
+  },
+  {
+   "type": "kv",
+   "kick": "Próxima decisão",
+   "title": [
+    "Ele quer",
+    "mais uma taça"
+   ],
+   "rows": [
+    [
+     "Jogo",
+     "Palmeiras x Grêmio"
+    ],
+    [
+     "Valendo",
+     "Copa do Brasil"
+    ],
+    [
+     "Quando",
+     "domingo, 16h"
+    ],
+    [
+     "Onde",
+     "Brasília"
+    ]
+   ],
+   "note": "Apesar do inchaço no rosto, Barboza nem cogita desfalcar o time."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Raça que",
+    "dá taça?"
+   ],
+   "sub": "Conte nos comentários o que você espera de Barboza na final."
+  }
+ ]
+}
