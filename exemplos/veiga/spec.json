@@ -1,0 +1,10 @@
+{"id":"_exemplo","photo":"photo.jpg","slides":[
+{"type":"cover","kick":"Planejamento 2027","title":["O primeiro reforço","de 2027 pode voltar"],"sub":"O Palmeiras conta com o retorno de **Raphael Veiga**, hoje emprestado ao América."},
+{"type":"cards","kick":"O empréstimo","title":["Emprestado até","31 de dezembro"],"cards":["Veiga foi emprestado ao **América, do México**, no início do ano","O clube mexicano tem **opção de compra** prevista no contrato","Antes de sair, o meia renovou com o Palmeiras **até o fim de 2028**"]},
+{"type":"bignum","kick":"Opção de compra do América","number":"US$ 6,5","wide":true,"label":"milhões no contrato","sub":"Cerca de **R$ 34 milhões** na cotação da época. O presidente Santiago Baños já declarou que o valor é alto demais e não deve fazer o investimento."},
+{"type":"kv","kick":"O que falta","title":["Decisão ainda","não é oficial"],"rows":[["Prazo do América","até dezembro"],["Palmeiras","aguarda a decisão"],["Visão interna","primeiro reforço"]],"note":"O vice-presidente Paulo Buosi já havia sinalizado o interesse no retorno do jogador na semana passada."},
+{"type":"strip","kick":"A história no Verdão","title":"Veiga|em números","stats":[["384","jogos"],["109","gols no século"],["57","gols no Allianz"]],"sub":"Maior artilheiro do Palmeiras no século e **maior goleador** do Allianz/Nubank Parque."},
+{"type":"bignum","kick":"Os títulos","number":"12","label":"títulos pelo Palmeiras","sub":"Segundo maior campeão da história do clube, atrás apenas de **Gustavo Gómez**, com 13."},
+{"type":"chips","kick":"Enquanto isso","title":["Recuperação","na Academia"],"sub":"Veiga se recupera de uma **cirurgia no ombro** e mantém contato com o elenco. No fim de semana, jantou com:","chips":["Carlos Miguel","Marcelo Lomba","Bruno Fuchs","Lucas Evangelista","Andreas Pereira","Mayke"],"note":"Mayke também faz tratamento na estrutura do Verdão."},
+{"type":"cta","title":["Quer o camisa 23","de volta?"],"sub":"O Palmeiras aguarda a decisão oficial do América."}
+]}

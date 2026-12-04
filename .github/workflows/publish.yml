@@ -1,0 +1,55 @@
+name: Publicar no Instagram (apos aprovacao)
+on:
+  push:
+    branches: [main]
+    paths: ['drafts/*/post.json']
+  workflow_dispatch:
+    inputs:
+      draft:
+        description: 'Pasta do rascunho (ex: 20261204-veiga-volta)'
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Publicar rascunhos aprovados
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          DRAFT_INPUT: ${{ github.event.inputs.draft }}
+          BEFORE: ${{ github.event.before }}
+          SHA: ${{ github.sha }}
+        run: |
+          if [ -n "$DRAFT_INPUT" ]; then
+            DIRS="drafts/$DRAFT_INPUT"
+          else
+            DIRS=$(git diff --name-only --diff-filter=AM "$BEFORE" "$SHA" -- 'drafts/*/post.json' | xargs -r -n1 dirname)
+          fi
+          for d in $DIRS; do
+            case "$(basename "$d")" in _*) continue;; esac
+            echo "== $d =="
+            python scripts/publish.py "$d"
+          done
+      - name: Registrar publicacao
+        run: |
+          git config user.name "memorias-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add drafts
+          if git diff --cached --quiet; then echo "nada a registrar"; else
+            git commit -m "publicado"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
