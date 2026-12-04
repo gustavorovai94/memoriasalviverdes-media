@@ -1,0 +1,98 @@
+{
+ "id": "20261204-patrocinio-master-do-palmeiras-pierre-finance-negocia-r-100-",
+ "photo": "photo.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "kick": "Patrocínio máster",
+   "title": [
+    "A camisa pode",
+    "mudar de marca"
+   ],
+   "sub": "O Palmeiras está próximo de um novo patrocinador máster, a **Pierre Finance**. Ainda não há nada assinado."
+  },
+  {
+   "type": "bignum",
+   "kick": "A proposta",
+   "number": "R$ 100",
+   "wide": true,
+   "label": "milhões fixos por temporada",
+   "sub": "O mesmo valor fixo do acordo atual. A Pierre Finance é uma empresa de **inteligência artificial para finanças**."
+  },
+  {
+   "type": "cards",
+   "kick": "Por que mudar",
+   "title": [
+    "Bets fora",
+    "da camisa"
+   ],
+   "cards": [
+    "A **Medida Provisória nº 1.394** proíbe as casas de apostas no Brasil",
+    "O clube tem contrato com a **Sportingbet até o fim de 2027**",
+    "Mas está **impedido de exibir** a marca"
+   ]
+  },
+  {
+   "type": "kv",
+   "kick": "A Sportingbet",
+   "title": [
+    "Dois cenários",
+    "para a marca"
+   ],
+   "rows": [
+    [
+     "Se a MP cair",
+     "barra traseira"
+    ],
+    [
+     "Se a MP for mantida",
+     "saída definitiva"
+    ]
+   ],
+   "note": "A saída do espaço máster ainda está em negociação."
+  },
+  {
+   "type": "text",
+   "kick": "Acordo com a bet",
+   "title": [
+    "Prêmio menor",
+    "por título"
+   ],
+   "paragraphs": [
+    "O Palmeiras propôs abrir mão de premiação por títulos. Se conquistar o **Intercontinental**, no Catar, receberia cerca de **metade** do previsto.",
+    "O objetivo é facilitar a negociação com a empresa que **já pagou a parte fixa de 2026** e ter segurança jurídica."
+   ]
+  },
+  {
+   "type": "kv",
+   "kick": "Prazos",
+   "title": [
+    "O que vem",
+    "pela frente"
+   ],
+   "rows": [
+    [
+     "Final contra o Grêmio",
+     "domingo, 17h"
+    ],
+    [
+     "Local",
+     "Mané Garrincha"
+    ],
+    [
+     "Prazo da MP",
+     "5/3/2027"
+    ]
+   ],
+   "note": "Estreia na final depende de a burocracia avançar. Sem aprovação no Congresso, a MP perde a validade."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Aprova a",
+    "mudança?"
+   ],
+   "sub": "Conte nos comentários o que achou da possível nova marca no máster."
+  }
+ ]
+}
