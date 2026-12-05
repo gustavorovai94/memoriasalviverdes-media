@@ -1,0 +1,89 @@
+{
+ "id": "20261205-escalacao-do-palmeiras-abel-comanda-treino-com-desfalques-e-",
+ "photo": "photo.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "kick": "Final da Copa do Brasil",
+   "title": [
+    "Quem joga",
+    "a decisão?"
+   ],
+   "sub": "**Palmeiras x Grêmio**, domingo (6/12), às 16h de Brasília. Há desfalques prováveis e vaga em disputa."
+  },
+  {
+   "type": "cards",
+   "kick": "Penúltimo treino",
+   "title": [
+    "Sexta-feira",
+    "na Academia"
+   ],
+   "cards": [
+    "Começou com **ativação muscular**",
+    "No gramado, **trabalhos táticos** e simulações de jogo",
+    "Terminou com atividade técnica em **dimensões reduzidas**"
+   ],
+   "note": "Foi o penúltimo treino em São Paulo antes da viagem para Brasília."
+  },
+  {
+   "type": "kv",
+   "kick": "Departamento médico",
+   "title": [
+    "Dois prováveis",
+    "desfalques"
+   ],
+   "rows": [
+    [
+     "Piquerez",
+     "coxa direita"
+    ],
+    [
+     "Paulinho",
+     "panturrilha direita"
+    ]
+   ],
+   "note": "Piquerez tem poucas chances de ficar à disposição; Paulinho é outro provável desfalque."
+  },
+  {
+   "type": "chips",
+   "kick": "Time titular",
+   "title": [
+    "A disputa",
+    "segue aberta"
+   ],
+   "sub": "Abel Ferreira ainda testa alternativas. Estes nomes disputam vaga entre os 11 iniciais:",
+   "chips": [
+    "Mauricio",
+    "Vitor Roque",
+    "Andreas Pereira"
+   ]
+  },
+  {
+   "type": "bignum",
+   "kick": "Marca no clube",
+   "number": "100",
+   "label": "jogos de Vitor Roque",
+   "sub": "O camisa 9 chegou à marca na **final da Libertadores**, contra o Estudiantes, e recebeu uma camisa enquadrada."
+  },
+  {
+   "type": "text",
+   "kick": "Palavra do camisa 9",
+   "title": [
+    "Um ano",
+    "de superação"
+   ],
+   "paragraphs": [
+    "Vitor Roque resumiu a temporada: **“O ano de 2026 foi muito difícil para mim.”**",
+    "Ele citou as muitas lesões, que atrapalharam a sequência, mas avaliou que coletivamente o ano foi muito bom."
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Quem você",
+    "escala?"
+   ],
+   "sub": "Deixe nos comentários o seu time para a final contra o Grêmio."
+  }
+ ]
+}
