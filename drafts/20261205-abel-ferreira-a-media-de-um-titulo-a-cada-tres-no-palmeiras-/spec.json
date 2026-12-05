@@ -1,0 +1,116 @@
+{
+ "id": "20261205-abel-ferreira-a-media-de-um-titulo-a-cada-tres-no-palmeiras-",
+ "photo": "photo.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "kick": "Final da Copa do Brasil",
+   "title": [
+    "Vem aí a",
+    "13ª taça?"
+   ],
+   "sub": "**Abel Ferreira** soma 12 títulos pelo Palmeiras e pode ampliar a marca neste domingo (6/12)."
+  },
+  {
+   "type": "strip",
+   "kick": "A era Abel",
+   "title": [
+    "Desde outubro",
+    "de 2020"
+   ],
+   "stats": [
+    [
+     "35",
+     "torneios disputados"
+    ],
+    [
+     "12",
+     "títulos"
+    ],
+    [
+     "10",
+     "vices"
+    ]
+   ],
+   "sub": "É a trajetória do treinador português no comando do Verdão."
+  },
+  {
+   "type": "bignum",
+   "kick": "A média",
+   "number": "1 em 3",
+   "wide": true,
+   "label": "competições vira título",
+   "sub": "São **35 torneios** para 12 conquistas: média de um título a cada **três** disputas."
+  },
+  {
+   "type": "text",
+   "kick": "Na história",
+   "title": [
+    "O maior",
+    "campeão"
+   ],
+   "paragraphs": [
+    "Abel é, isoladamente, o **treinador mais vitorioso** da história do Palmeiras.",
+    "Ele dividia a liderança com **Oswaldo Brandão** até março deste ano, quando conquistou o Paulista sobre o Novorizontino."
+   ]
+  },
+  {
+   "type": "kv",
+   "kick": "A chance da 13ª",
+   "title": [
+    "Decisão em",
+    "jogo único"
+   ],
+   "rows": [
+    [
+     "Jogo",
+     "Palmeiras x Grêmio"
+    ],
+    [
+     "Quando",
+     "domingo (6/12), 16h"
+    ],
+    [
+     "Estádio",
+     "Mané Garrincha"
+    ],
+    [
+     "Cidade",
+     "Brasília"
+    ]
+   ],
+   "note": "Horário de Brasília."
+  },
+  {
+   "type": "kv",
+   "kick": "Depois, no Catar",
+   "title": [
+    "Copa",
+    "Intercontinental"
+   ],
+   "rows": [
+    [
+     "9/12: estreia",
+     "Toluca"
+    ],
+    [
+     "12/12, se vencer",
+     "Mamelodi Sundowns"
+    ],
+    [
+     "16/12, se avançar",
+     "PSG"
+    ]
+   ],
+   "note": "O contrato de Abel vai até o fim de 2027."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Qual taça de Abel",
+    "é a maior?"
+   ],
+   "sub": "Conte nos comentários qual das conquistas mais marcou você."
+  }
+ ]
+}
